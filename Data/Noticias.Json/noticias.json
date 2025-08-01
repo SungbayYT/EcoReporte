@@ -1,0 +1,50 @@
+[
+    {
+        "titulo": "Colombia lanza plan nacional de reforestación masiva",
+        "fecha": "2025-07-30",
+        "resumen": "El gobierno colombiano anuncia un ambicioso programa para plantar 180 millones de árboles en los próximos 4 años, enfocándose en la Amazonía y la región andina.",
+        "enlace": "https://www.minambiente.gov.co/reforestacion-colombia-2025"
+    },
+    {
+        "titulo": "Energía solar alcanza récord histórico en Latinoamérica",
+        "fecha": "2025-07-28",
+        "resumen": "La capacidad instalada de energía solar en la región creció un 40% en 2024, con Colombia, México y Chile liderando la transición energética verde.",
+        "enlace": "https://www.irena.org/solar-latam-2025"
+    },
+    {
+        "titulo": "Nueva política reduce emisiones de CO2 en transporte público",
+        "fecha": "2025-07-25",
+        "resumen": "Ciudades como Bogotá y Medellín implementan flotas de buses eléctricos que podrían reducir las emisiones urbanas en un 35% para 2030.",
+        "enlace": "https://www.transmilenio.gov.co/buses-electricos-2025"
+    },
+    {
+        "titulo": "Descubren nueva especie en el Parque Tayrona",
+        "fecha": "2025-07-22",
+        "resumen": "Científicos colombianos identifican una nueva especie de rana en peligro de extinción, destacando la importancia de conservar los ecosistemas costeros.",
+        "enlace": "https://www.sinchi.org.co/nueva-especie-tayrona-2025"
+    },
+    {
+        "titulo": "Proyecto de limpieza marina retira 50 toneladas de plástico",
+        "fecha": "2025-07-20",
+        "resumen": "Iniciativa ciudadana en Cartagena y Santa Marta logra remover residuos plásticos del Caribe, involucrando a más de 1,000 voluntarios.",
+        "enlace": "https://www.oceanosanos.org/limpieza-caribe-2025"
+    },
+    {
+        "titulo": "Agricultura sostenible reduce uso de pesticidas en 60%",
+        "fecha": "2025-07-18",
+        "resumen": "Programa piloto en el Valle del Cauca demuestra que técnicas agroecológicas mantienen productividad mientras protegen el medio ambiente.",
+        "enlace": "https://www.ica.gov.co/agricultura-sostenible-valle-2025"
+    },
+    {
+        "titulo": "Reserva natural de Chingaza expande área protegida",
+        "fecha": "2025-07-15",
+        "resumen": "El Parque Nacional Natural Chingaza aumenta su territorio en 15,000 hectáreas para proteger fuentes hídricas que abastecen a Bogotá.",
+        "enlace": "https://www.parquesnacionales.gov.co/chingaza-expansion-2025"
+    },
+    {
+        "titulo": "Tecnología verde: Colombia desarrolla biocombustibles de algas",
+        "fecha": "2025-07-12",
+        "resumen": "Universidad Nacional presenta innovador proyecto para producir combustible sostenible a partir de microalgas cultivadas en laboratorio.",
+        "enlace": "https://www.unal.edu.co/biocombustibles-algas-2025"
+    }
+]
